@@ -40,6 +40,10 @@
 
     `$ git clone git@github.com:username/mozkportal.git`
 
+* Installing dependecies
+
+    `$ sudo npm -g install`
+
 **Running the sails application**
 
 > "Sails don't run, it sails after the anchors are lifted."
