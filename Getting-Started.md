@@ -28,7 +28,7 @@
 
 **Install sails module**
 
-    `$ sudo npm -g install sails
+    `$ sudo npm -g install sails`
 
 ## Using Sails
 
