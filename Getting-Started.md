@@ -20,15 +20,16 @@
 
 **Make sure npm version is greater than 1.4.0.**
 
-    `$ sudo npm -g install npm@latest`
+    $ sudo npm -g install npm@latest
 
 **Install Forever module**
 
-    `$ sudo npm -g install forever`
+    $ sudo npm -g install forever
 
 **Install sails module**
 
-    `$ sudo npm -g install sails`
+    $ sudo npm -g install sails
+	
 
 ## Using Sails
 
@@ -44,10 +45,10 @@
 
 > "Sails don't run, it sails after the anchors are lifted."
 
-    `$ cd mozkportal`
+    $ cd mozkportal
 
-    `$ sudo npm -g install`
+    $ sudo npm -g install
 
-    `$ sails lift`
+    $ sails lift
 
 Wish you happy sailing. Enjoy!
